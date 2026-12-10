@@ -3,12 +3,245 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Courtney Lanka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
-        
+        <header class="header">
+            <a href="#" class="logo_link">
+                <img src="logo.png" alt="Courtney Lanka" class="logo">
+            </a>
+
+            <nav class="mid_a">
+                <a href="#process" class="nav_link">How to start</a>
+                <select class="nav_link nav_select" aria-label="Services">
+                    <option value="" selected hidden>Services</option>
+                </select>
+                <select class="nav_link nav_select" aria-label="Technologies">
+                    <option value="" selected hidden>Technologies</option>
+                </select>
+                <a href="#careers" class="nav_link">Careers</a>
+            </nav>
+
+            <div class="header_right">
+                <a href="#process" class="btn_outline">BUILD A TEAM →</a>
+                <a href="#footer" class="nav_link">Contact us</a>
+            </div>
+
+            <button type="button" class="burger_btn" onclick="toggleMenu()" aria-label="Menu">
+                <img src="Menu.png" alt="Menu" class="menu_img">
+            </button>
+        </header>
+
+        <div class="mobile_menu" id="mobileMenu">
+            <div class="mobile_menu_top">
+                <button type="button" class="close_btn" onclick="toggleMenu()" aria-label="Close">✕</button>
+            </div>
+
+            <nav class="mobile_menu_links">
+                <a href="#process" class="mobile_link active" onclick="toggleMenu()">How to start</a>
+                <select class="mobile_link mobile_select" aria-label="Services">
+                    <option value="" selected hidden>Services</option>
+                </select>
+                <select class="mobile_link mobile_select" aria-label="Technologies">
+                    <option value="" selected hidden>Technologies</option>
+                </select>
+                <a href="#careers" class="mobile_link" onclick="toggleMenu()">Careers</a>
+            </nav>
+
+            <a href="#process" class="btn_primary mobile_team_btn" onclick="toggleMenu()">Build a team →</a>
+        </div>
+
+        <section class="section1">
+            <div class="section1_content">
+                <h1 class="section1_title">Building dev team, Quickly and Affordably</h1>
+                <p class="section1_text">
+                    We specialize in helping you build a team of expert developers, testers, and leaders. We are setup to deliver long term solutions, or scale to different needs quickly.
+                </p>
+                <a href="#process" class="btn_primary">Build a team →</a>
+            </div>
+
+            <div class="section1_image_box">
+                <img src="photo1.jpg" alt="Development team" class="section1_img">
+            </div>
+        </section>
+
+        <section class="section2" id="services">
+            <div class="section2_mobile_head">
+                <span class="section2_tag">Solutions</span>
+                <h2 class="section2_mobile_title">Software Solutions, with expert software engineering teams</h2>
+                <p class="section2_mobile_desc">
+                    We specialize in helping you build a team of expert developers, testers, and leaders.
+                </p>
+            </div>
+
+            <div class="section2_list">
+                <div class="section2_card">
+                    <div class="section2_icon_box">
+                        <img src="cube.png" alt="Architect your Solution" class="section2_icon">
+                    </div>
+                    <div class="section2_info">
+                        <h3 class="section2_title">Architect your Solution</h3>
+                        <p class="section2_text">
+                            Our team in on your operational, technological, and strategic challenges through an in-depth understanding of your business. We design a strategic roadmap to guide your result-oriented goals.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="section2_card">
+                    <div class="section2_icon_box">
+                        <img src="mac.png" alt="Engineer your Solution" class="section2_icon">
+                    </div>
+                    <div class="section2_info">
+                        <h3 class="section2_title">Engineer your Solution</h3>
+                        <p class="section2_text">
+                            We promptly put together your nearshore engineering dream team to fulfill your specific requirements. We create the most elegant solution for your difficulties by combining our deep tech expertise, Top 1% Tech Talent, and industry-specific experience.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="section2_card">
+                    <div class="section2_icon_box">
+                        <img src="shesteryonki.png" alt="ReEngineer your Business Process" class="section2_icon">
+                    </div>
+                    <div class="section2_info">
+                        <h3 class="section2_title">ReEngineer your Business Process</h3>
+                        <p class="section2_text">
+                            Bolster by our team, your digital transformation swiftly gains speed and evolves into a digital acceleration. This process places the foundation for a more efficient and strong business that can meet demands at scale.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
     </div>
+
+    <section class="section3" id="process">
+        <div class="container">
+            <div class="section3_header">
+                <span class="section3_subtitle">How to Start</span>
+                <h2 class="section3_title">Easy Process</h2>
+                <p class="section3_desc">
+                    We specialize in helping you build a team of expert developers, testers, and leaders.
+                </p>
+            </div>
+
+            <div class="section3_steps">
+                <div class="section3_step_item">
+                    <img src="you_ask.png" alt="You Ask" class="section3_step_icon">
+                    <div class="section3_step_label">
+                        <span class="section3_step_num">01</span>
+                        <span class="section3_step_name">YOU ASK</span>
+                    </div>
+                </div>
+
+                <div class="section3_step_item">
+                    <img src="we_proceed.png" alt="We Proceed" class="section3_step_icon">
+                    <div class="section3_step_label">
+                        <span class="section3_step_num">02</span>
+                        <span class="section3_step_name">WE PROCEED</span>
+                    </div>
+                </div>
+
+                <div class="section3_step_item">
+                    <img src="handskake.png" alt="Negotiate" class="section3_step_icon">
+                    <div class="section3_step_label">
+                        <span class="section3_step_num">03</span>
+                        <span class="section3_step_name">Negotiate</span>
+                    </div>
+                </div>
+
+                <div class="section3_step_item">
+                    <img src="negotiate.png" alt="You Get" class="section3_step_icon">
+                    <div class="section3_step_label">
+                        <span class="section3_step_num">04</span>
+                        <span class="section3_step_name">YOU GET</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer_top">
+                <div class="footer_col footer_brand">
+                    <img src="logo.png" alt="Courtney Lanka" class="footer_logo">
+                    <p class="footer_about">
+                        Expertly trained, battle-tested, elite software developers on demand
+                    </p>
+
+                    <div class="contact_list">
+                        <div class="contact_item">
+                            <img src="Phone enabled.png" alt="Phone" class="contact_icon">
+                            <span>+94 713249222</span>
+                        </div>
+                        <div class="contact_item">
+                            <img src="Email.png" alt="Email" class="contact_icon">
+                            <span>hello@courtney.lk</span>
+                        </div>
+                        <div class="contact_item contact_address">
+                            <img src="Location on.png" alt="Location" class="contact_icon">
+                            <span>
+                                Courtney Lanka (Private) Limited<br>
+                                Level 35<br>
+                                World Trade Center<br>
+                                Colombo 01
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="follow_box">
+                        <p class="follow_title">Follow us</p>
+                        <div class="social_links">
+                            <a href="#"><img src="LinkedIn.png" alt="LinkedIn" class="social_icon"></a>
+                            <a href="#"><img src="Facebook.png" alt="Facebook" class="social_icon"></a>
+                            <a href="#"><img src="Instagram.png" alt="Instagram" class="social_icon"></a>
+                            <a href="#"><img src="Twitter.png" alt="Twitter" class="social_icon"></a>
+                            <a href="#"><img src="YouTube.png" alt="YouTube" class="social_icon"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer_col">
+                    <h4 class="footer_heading">Company</h4>
+                    <a href="#" class="footer_link">About Us</a>
+                    <a href="#" class="footer_link">Success Stories</a>
+                    <a href="#" class="footer_link">Privacy Policy</a>
+                    <a href="#" class="footer_link">Terms &amp; Conditions</a>
+                    <a href="#" class="footer_link">Contact Us</a>
+                </div>
+
+                <div class="footer_col">
+                    <h4 class="footer_heading">Services</h4>
+                    <a href="#" class="footer_link">Hire Permanent Staff</a>
+                    <a href="#" class="footer_link">Staff Augmentation</a>
+                    <a href="#" class="footer_link">Software Outsourcing</a>
+                    <a href="#" class="footer_link">Build Remote Office</a>
+                </div>
+
+                <div class="footer_col">
+                    <h4 class="footer_heading">How to Start</h4>
+                    <a href="#" class="footer_link">You Asked</a>
+                    <a href="#" class="footer_link">We Proceed</a>
+                    <a href="#" class="footer_link">Negotiate</a>
+                    <a href="#" class="footer_link">You Get</a>
+                </div>
+            </div>
+
+            <div class="footer_bottom">
+                <p class="copyright">© 2022 courtney</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+    </script>
 </body>
 </html>
